@@ -1,0 +1,6 @@
+cat << 'EOF' > dictionnaire.txt
+123456
+password
+SuperSecretPassword!
+admin123
+EOF
